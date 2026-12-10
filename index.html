@@ -8,13 +8,14 @@
   <script>(function(){var r=location.hash.replace(/^#\/?/,'').trim().toLowerCase().split('/')[0];if(r==='map'||r==='atlas')r='experience';if(r==='book'||r==='experience'||r==='portfolio'){document.documentElement.dataset.openingRoute=r;var c={book:'#261b12',experience:'#d6b685',portfolio:'#ceab78'}[r];var m=document.querySelector('meta[name="theme-color"]');if(m&&c)m.setAttribute('content',c);}})();</script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1012'/%3E%3Cpath d='M32 6l5 21 21 5-21 5-5 21-5-21-21-5 21-5z' fill='%23e1c48d'/%3E%3Cpath d='M32 6v26l5-5zM58 32H32l5 5zM32 58V32l-5 5zM6 32h26l-5-5z' fill='%239a7542'/%3E%3C/svg%3E">
   <title>加利利海方舟 · 江宜航</title>
+  <link id="portfolio-stamps-preload" rel="preload" as="image" media="not all" href="./assets/portfolio-stamps.7e507277f223.webp">
   <link rel="preload" as="image" href="./assets/panorama.a4b1d8471506.webp" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="./assets/zhuque-fangsong-title.478fdb2da178.woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/site.c203ffb9a3cc.css">
+  <link rel="stylesheet" href="./assets/site.4d8733feca87.css">
   <link rel="modulepreload" href="./assets/chunk.6HMZPIQY.js">
   <link rel="modulepreload" href="./assets/chunk.FSM4I6EZ.js">
   <link rel="modulepreload" href="./assets/chunk.276HBGQW.js">
-  <script type="module" src="./assets/cover.VATGA5FB.js"></script>
+  <script type="module" src="./assets/cover.IOJU4RHL.js"></script>
   <link rel="license" href="./assets/licenses.749c90ebaa64.txt">
 </head>
 <body>
@@ -174,8 +175,7 @@
           </nav>
           <article class="atlas-experience-card" id="guangdong-experience-detail" aria-labelledby="guangdong-selection" hidden>
             <button type="button" class="atlas-card-back" id="guangdong-experience-back" aria-label="收起详情">收起</button>
-            <div class="atlas-card-pages"></div>
-            <template id="atlas-card-template"><div class="atlas-card-page">
+            <div class="atlas-card-page">
             <header class="atlas-card-heading">
               <p id="guangdong-experience-kind"></p>
               <h3 id="guangdong-selection" tabindex="-1"></h3>
@@ -189,7 +189,7 @@
               <h4 id="guangdong-highlights-heading"></h4>
               <ul id="guangdong-highlights"></ul>
             </section>
-            </div></template>
+            </div>
           </article>
         </aside>
       </div>
