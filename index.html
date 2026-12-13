@@ -11,11 +11,11 @@
   <link id="portfolio-stamps-preload" rel="preload" as="image" media="not all" href="./assets/portfolio-stamps.7e507277f223.webp">
   <link rel="preload" as="image" href="./assets/panorama.a4b1d8471506.webp" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="./assets/zhuque-fangsong-title.478fdb2da178.woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/site.d75606fd7d53.css">
+  <link rel="stylesheet" href="./assets/site.8cace2da74ee.css">
   <link rel="modulepreload" href="./assets/chunk.6HMZPIQY.js">
   <link rel="modulepreload" href="./assets/chunk.FSM4I6EZ.js">
   <link rel="modulepreload" href="./assets/chunk.276HBGQW.js">
-  <script type="module" src="./assets/cover.IOJU4RHL.js"></script>
+  <script type="module" src="./assets/cover.GM6L32F2.js"></script>
   <link rel="license" href="./assets/licenses.749c90ebaa64.txt">
 </head>
 <body>
@@ -226,7 +226,9 @@
     <div class="portfolio-artwork">
       <figure class="portfolio-plate" data-portfolio-plate>
         <div class="portfolio-illustration portfolio-preview" data-engraving="globe">
-          <video controls muted playsinline preload="none" data-poster="./assets/portfolio-globe.f81911601f2e.webp" data-src="./assets/gbti-globe-showcase.1cf9d13cae34.mp4" aria-label="GBTI 金融资讯交互地球仪演示"></video>
+          <video controls muted playsinline preload="none" data-reel="globe-demo" data-poster="./assets/portfolio-globe.f81911601f2e.webp" data-src="./assets/gbti-globe-showcase.1cf9d13cae34.mp4" aria-label="GBTI 金融资讯交互地球仪演示"></video>
+          <img class="folio-photo" data-reel="globe-booth" data-src="./assets/portfolio-globe-booth.533091a58065.webp" alt="文理搭伴 · AI 智能游园会 GBTI 线下展位" hidden>
+          <img class="folio-photo" data-reel="globe-scene" data-src="./assets/portfolio-globe-scene.1255dc8a50ef.webp" alt="文理搭伴 · AI 智能游园会现场体验 GBTI 投资人格测试" hidden>
           <p class="portfolio-video-status" role="status" hidden>视频载入失败，请切换作品后重试。</p>
         </div>
         <div class="portfolio-illustration portfolio-preview" data-engraving="film" hidden>
@@ -249,6 +251,15 @@
           </div>
         </div>
       </figure>
+
+      <div class="folio-subbar folio-reel-bar" data-subbar="globe" data-no-swipe>
+        <span class="folio-subbar-label">展示</span>
+        <div class="folio-reel-group" role="group" aria-label="切换 GBTI 展示内容">
+          <button type="button" class="folio-tag" data-reel-switch="globe-demo" aria-pressed="true"><span>地球仪演示</span></button>
+          <button type="button" class="folio-tag" data-reel-switch="globe-booth" aria-pressed="false"><span>游园会展位</span></button>
+          <button type="button" class="folio-tag" data-reel-switch="globe-scene" aria-pressed="false"><span>现场体验</span></button>
+        </div>
+      </div>
 
       <div class="folio-subbar folio-reel-bar" data-subbar="film" data-no-swipe hidden>
         <span class="folio-subbar-label">片目</span>
