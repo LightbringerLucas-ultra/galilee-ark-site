@@ -11,11 +11,11 @@
   <link id="portfolio-stamps-preload" rel="preload" as="image" media="not all" href="./assets/portfolio-stamps.7e507277f223.webp">
   <link rel="preload" as="image" href="./assets/panorama.a4b1d8471506.webp" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="./assets/zhuque-fangsong-title.478fdb2da178.woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/site.8cace2da74ee.css">
+  <link rel="stylesheet" href="./assets/site.e5bfdce14b4c.css">
   <link rel="modulepreload" href="./assets/chunk.6HMZPIQY.js">
   <link rel="modulepreload" href="./assets/chunk.FSM4I6EZ.js">
   <link rel="modulepreload" href="./assets/chunk.276HBGQW.js">
-  <script type="module" src="./assets/cover.GM6L32F2.js"></script>
+  <script type="module" src="./assets/cover.4V4QZVO4.js"></script>
   <link rel="license" href="./assets/licenses.749c90ebaa64.txt">
 </head>
 <body>
@@ -240,15 +240,11 @@
           <video controls muted playsinline preload="none" data-poster="./assets/portfolio-kingdom.912c0fe46873.webp" data-src="./assets/kingdom-montage.79659cdf5b29.mp4" aria-label="《王国：经典版》宣传片"></video>
           <p class="portfolio-video-status" role="status" hidden>视频载入失败，请切换作品后重试。</p>
         </div>
-        <div class="portfolio-illustration portfolio-gallery-stage" data-engraving="luckjingle-shopee-orca" data-no-swipe hidden>
-          <div class="folio-gallery" data-gallery>
-            <img class="folio-slide" data-slide="0" data-src="./assets/portfolio-luckjingle-orca.27180321ed7a.webp" data-caption="Orca 6 阶段异构多 Agent 编排" alt="Orca 6 阶段异构多 Agent 编排架构图">
-            <img class="folio-slide" data-slide="1" data-src="./assets/portfolio-luckjingle-demo.bad94aa2362f.webp" data-caption="离线交互原型 · 动态沙盘" alt="鹿匠 Shopee 离线交互原型动态沙盘" hidden>
-            <img class="folio-slide" data-slide="2" data-src="./assets/portfolio-luckjingle-plan.8310e07a1bfc.webp" data-caption="41 页跨境运营方案" alt="鹿匠 Shopee 41 页运营规划方案" hidden>
-          </div>
-          <div class="folio-live" data-live-stage hidden>
-            <iframe data-live-src="./assets/luckjingle-ai-ops-demo.b5e30b297d82.html" title="鹿匠 Shopee 离线交互原型" loading="lazy"></iframe>
-          </div>
+        <div class="portfolio-illustration portfolio-preview" data-engraving="luckjingle-shopee-orca" hidden>
+          <img class="folio-photo" data-reel="orca" data-src="./assets/portfolio-luckjingle-orca.cb6066f6d1f1.webp" alt="Orca 6 阶段异构多 Agent 编排架构图">
+          <img class="folio-photo" data-reel="sandbox" data-src="./assets/portfolio-luckjingle-demo.bad94aa2362f.webp" alt="鹿匠 Shopee 离线交互原型动态沙盘" hidden>
+          <img class="folio-photo" data-reel="plan" data-src="./assets/portfolio-luckjingle-plan.8310e07a1bfc.webp" alt="鹿匠 Shopee 41 页运营规划方案" hidden>
+          <iframe class="folio-live" data-reel="live" data-live-src="./assets/luckjingle-ai-ops-demo.b5e30b297d82.html" title="鹿匠 Shopee 离线交互原型" loading="lazy" hidden></iframe>
         </div>
       </figure>
 
@@ -269,17 +265,14 @@
         </div>
       </div>
 
-      <div class="folio-subbar folio-gallery-bar" data-subbar="luckjingle-shopee-orca" data-no-swipe hidden>
-        <div class="folio-gallery-nav" data-gallery-controls>
-          <div class="folio-pager" role="group" aria-label="图版翻页">
-            <button type="button" class="folio-step" data-gallery-prev aria-label="上一张图版">‹</button>
-            <span class="folio-counter" data-gallery-counter>I / III</span>
-            <button type="button" class="folio-step" data-gallery-next aria-label="下一张图版">›</button>
-          </div>
-          <span class="folio-caption" data-gallery-caption>Orca 6 阶段异构多 Agent 编排</span>
+      <div class="folio-subbar folio-reel-bar" data-subbar="luckjingle-shopee-orca" data-no-swipe hidden>
+        <span class="folio-subbar-label">图版</span>
+        <div class="folio-reel-group" role="group" aria-label="切换鹿匠 Shopee 图版">
+          <button type="button" class="folio-tag" data-reel-switch="orca" aria-pressed="true"><span>编排架构</span></button>
+          <button type="button" class="folio-tag" data-reel-switch="sandbox" aria-pressed="false"><span>动态沙盘</span></button>
+          <button type="button" class="folio-tag" data-reel-switch="plan" aria-pressed="false"><span>运营方案</span></button>
+          <button type="button" class="folio-tag" data-reel-switch="live" aria-pressed="false"><span>交互原型</span></button>
         </div>
-        <span class="folio-live-hint" data-live-hint hidden>离线交互原型已开启</span>
-        <button type="button" class="folio-ribbon" data-live-toggle aria-pressed="false"><span>开启交互原型</span></button>
       </div>
     </div>
 
@@ -324,7 +317,7 @@
         </dl>
         <div class="portfolio-actions">
           <a class="portfolio-action" href="./assets/luckjingle-ai-ops-demo.b5e30b297d82.html" data-blob-link="text/html;charset=utf-8" target="_blank" rel="noopener noreferrer"><span>体验交互原型</span><span class="folio-action-mark" aria-hidden="true">↗</span></a>
-          <a class="portfolio-action portfolio-action-secondary" href="./assets/luckjingle-shopee-plan.3a2bf791bf20.pdf" data-blob-link="application/pdf" target="_blank" rel="noopener noreferrer"><span>查看 41 页方案</span><span class="folio-action-mark" aria-hidden="true">↗</span></a>
+          <a class="portfolio-link" href="./assets/luckjingle-shopee-plan.3a2bf791bf20.pdf" data-blob-link="application/pdf" target="_blank" rel="noopener noreferrer"><span>查看 41 页方案</span><span class="folio-link-mark" aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>
